@@ -20,9 +20,9 @@
                     },
                     colors: {
                         brand: {
-                            light: '#fdf2f8', // pink-50
-                            DEFAULT: '#ec4899', // pink-500
-                            dark: '#be185d', // pink-700
+                            light: '#fdf2f8',
+                            DEFAULT: '#ec4899',
+                            dark: '#be185d',
                         }
                     }
                 }
@@ -30,7 +30,6 @@
         }
     </script>
     <style>
-        /* Animación suave para las tarjetas */
         .gift-card {
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
@@ -39,7 +38,6 @@
             box-shadow: 0 10px 25px -5px rgba(236, 72, 153, 0.4);
         }
         
-        /* Efecto de confeti simple */
         .confetti {
             position: absolute;
             width: 10px;
@@ -54,12 +52,10 @@
 </head>
 <body class="bg-brand-light min-h-screen relative overflow-x-hidden">
 
-    <!-- Contenedor para el confeti -->
     <div id="confetti-container" class="fixed inset-0 pointer-events-none z-0"></div>
 
     <div class="container mx-auto px-4 py-12 relative z-10 max-w-5xl">
         
-        <!-- Encabezado -->
         <header class="text-center mb-16">
             <div class="inline-block bg-white px-6 py-2 rounded-full shadow-sm mb-4 text-brand-dark font-semibold text-sm tracking-wide uppercase">
                 <i class="fa-solid fa-cake-candles mr-2 text-brand"></i> ¡Se acerca mi cumpleaños!
@@ -72,15 +68,13 @@
             </p>
         </header>
 
-        <!-- Cuadrícula de Regalos -->
         <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-            <!-- Regalo 1 -->
             <article class="gift-card bg-white rounded-2xl overflow-hidden shadow-lg border border-pink-100 flex flex-col">
                 <div class="h-48 bg-gray-200 relative overflow-hidden group">
                     <img src="https://farmaciassimilaresmx.vtexassets.com/arquivos/ids/164839-1200-800?v=639178227810170000&width=1200&height=800&aspect=true" alt="Muñeco Dr Simi Buzz Lightyear" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                     <div class="absolute top-3 right-3 bg-white/90 backdrop-blur text-brand-dark px-3 py-1 rounded-full text-sm font-bold shadow-sm">
-                         $399 MXN
+                        ~ $399 MXN
                     </div>
                 </div>
                 <div class="p-6 flex flex-col flex-grow">
@@ -94,12 +88,11 @@
                 </div>
             </article>
 
-            <!-- Regalo 2 -->
             <article class="gift-card bg-white rounded-2xl overflow-hidden shadow-lg border border-pink-100 flex flex-col">
                 <div class="h-48 bg-gray-200 relative overflow-hidden group">
                     <img src="https://m.media-amazon.com/images/I/61BhEfwvNxL._AC_SL1000_.jpg" alt="Pepinillos en Vinagre" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                     <div class="absolute top-3 right-3 bg-white/90 backdrop-blur text-brand-dark px-3 py-1 rounded-full text-sm font-bold shadow-sm">
-                         $145 MXN
+                        ~ $145 MXN
                     </div>
                 </div>
                 <div class="p-6 flex flex-col flex-grow">
@@ -107,13 +100,12 @@
                     <p class="text-gray-600 text-sm mb-6 flex-grow">
                         Hace mucho que quiero leer este clásico de la ciencia ficción y esta edición de pasta dura está hermosa.
                     </p>
-                    <a href="https://www.farmaciasdesimilares.com/muneco_dr_simi_buzz_lightyear/p" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brand hover:bg-brand-dark text-white font-semibold py-3 px-4 rounded-xl transition-colors duration-300">
-                        <i class="fa-solid fa-cart-shopping mr-2"></i> Ver en Amazon México
+                    <a href="https://a.co/d/06sPvpfT" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-gray-800 hover:bg-gray-900 text-white font-semibold py-3 px-4 rounded-xl transition-colors duration-300">
+                        <i class="fa-solid fa-book-open mr-2"></i> Ver en Amazon Mx
                     </a>
                 </div>
             </article>
 
-            <!-- Regalo 3 -->
             <article class="gift-card bg-white rounded-2xl overflow-hidden shadow-lg border border-pink-100 flex flex-col">
                 <div class="h-48 bg-gray-200 relative overflow-hidden group">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBRr-cBnhDzDffNZfR8Sno_DaObUWv4bdcIzSVJdg3cyem-J0OhKv32gA4&s=10" alt="Tarjeta Miniso" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
@@ -130,14 +122,13 @@
                         <i class="fa-solid fa-book-open mr-2"></i> Directamente en Miniso Galerias
                     </a>
                 </div>
-            </article> <!-- ¡Esta etiqueta faltaba! -->
+            </article>
 
-            <!-- Regalo 4 -->
             <article class="gift-card bg-white rounded-2xl overflow-hidden shadow-lg border border-pink-100 flex flex-col">
                 <div class="h-48 bg-gray-200 relative overflow-hidden group">
-                    <img src="https://cdn.forbes.com.mx/2018/04/Lego2.jpg" alt="Figuras Lego" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqk4C7DMc6fXO5YP5sxYBMLKb4nhuCsg6NQ-jWIC-4sREiOai_QvPawC2v&s=10" alt="Figuras Lego" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                     <div class="absolute top-3 right-3 bg-white/90 backdrop-blur text-brand-dark px-3 py-1 rounded-full text-sm font-bold shadow-sm">
-                         $299 MXN
+                        ~ $299 MXN
                     </div>
                 </div>
                 <div class="p-6 flex flex-col flex-grow">
@@ -153,35 +144,12 @@
 
         </main>
 
-        <!-- Pie de página -->
         <footer class="mt-16 text-center text-gray-500 text-sm">
             <p>Hecho con ❤️</p>
         </footer>
     </div>
 
-    <!-- Script para interactividad -->
     <script>
-        // Función para copiar correo al portapapeles
-        function copyToClipboard(text) {
-            // Crear un elemento de texto temporal
-            const tempInput = document.createElement("input");
-            tempInput.value = text;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            document.execCommand("copy");
-            document.body.removeChild(tempInput);
-            
-            // Mostrar mensaje de éxito
-            const msg = document.getElementById('copy-msg');
-            if(msg) {
-                msg.style.opacity = '1';
-                setTimeout(() => {
-                    msg.style.opacity = '0';
-                }, 2000);
-            }
-        }
-
-        // Sistema simple de confeti al cargar la página
         function createConfetti() {
             const colors = ['#ec4899', '#3b82f6', '#10b981', '#f59e0b', '#8b5cf6'];
             const container = document.getElementById('confetti-container');
@@ -190,13 +158,11 @@
                 const confeto = document.createElement('div');
                 confeto.classList.add('confetti');
                 
-                // Propiedades aleatorias
                 confeto.style.left = Math.random() * 100 + 'vw';
                 confeto.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
                 confeto.style.animationDuration = (Math.random() * 3 + 2) + 's';
                 confeto.style.animationDelay = Math.random() * 5 + 's';
                 
-                // Formas aleatorias (cuadrados o círculos)
                 if (Math.random() > 0.5) {
                     confeto.style.borderRadius = '50%';
                 }
@@ -205,7 +171,6 @@
             }
         }
 
-        // Iniciar el confeti cuando la página cargue
         window.onload = createConfetti;
     </script>
 </body>
